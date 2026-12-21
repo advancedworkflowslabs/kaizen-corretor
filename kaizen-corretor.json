@@ -4,5 +4,5 @@
   "description": "Copiloto somente leitura do catálogo oficial da Kaizen Brasil Imóveis para corretores.",
   "skills": ["skills/kaizen-imoveis-catalogo/SKILL.md"],
   "mcp": ".mcp.json",
-  "login": "OAuth: clique em Conectar e digite o código de corretor na página da Kaizen. Nunca no chat."
+  "login": "OAuth: clique em Conectar e use Entrar com Google e escolha uma conta com e-mail verificado. A indicação do Muse não dá acesso. Nunca envie senha no chat."
 }

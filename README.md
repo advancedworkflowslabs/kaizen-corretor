@@ -8,10 +8,10 @@ Skill + conector MCP para corretores da Kaizen Brasil Imóveis buscarem imóveis
 1. Skill: copie `skills/kaizen-imoveis-catalogo/SKILL.md` para as skills do seu agente (Muse, Claude, Codex...).
 2. Conector MCP (HTTP streamable, OAuth), também em `.mcp.json`:
    https://awmcps-catalogokaizen.pages.dev
-3. Clique em Conectar. Abre a página da Kaizen: digite ali seu código de corretor. Nunca cole código ou senha no chat.
+3. Clique em Conectar. Use Entrar com Google e escolha uma conta com e-mail verificado. A indicação do Muse não dá acesso. Nunca envie senha no chat.
 4. Teste: "status do catálogo" e "apartamento 3 quartos com 2 vagas à venda em São José".
 
 ## Regras
 Somente leitura: não envia, não agenda, não salva. Só imóveis reais do catálogo; filtros nunca relaxados em silêncio;
 sem endereço exato, proprietário, dados internos ou de clientes; condomínio/IPTU ausente = "não informado".
-Código de acesso é pessoal e pode ser revogado pela Kaizen a qualquer momento.
+O acesso é pessoal e pode ser revogado pela Kaizen a qualquer momento.
