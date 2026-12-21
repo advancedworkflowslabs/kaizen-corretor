@@ -7,7 +7,7 @@ Skill + conector MCP para corretores da Kaizen Brasil Imóveis buscarem imóveis
 ## Instalar
 1. Skill: copie `skills/kaizen-imoveis-catalogo/SKILL.md` para as skills do seu agente (Muse, Claude, Codex...).
 2. Conector MCP (HTTP streamable, OAuth), também em `.mcp.json`:
-   https://gfxlgyokrlqnvjzjjlwk.supabase.co/functions/v1/kaizen-catalog-mcp
+   https://awmcps-catalogokaizen.pages.dev
 3. Clique em Conectar. Abre a página da Kaizen: digite ali seu código de corretor. Nunca cole código ou senha no chat.
 4. Teste: "status do catálogo" e "apartamento 3 quartos com 2 vagas à venda em São José".
 
