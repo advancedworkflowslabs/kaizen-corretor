@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "kaizen-imoveis": {
+      "type": "http",
+      "url": "https://gfxlgyokrlqnvjzjjlwk.supabase.co/functions/v1/kaizen-catalog-mcp",
+      "auth": "oauth"
+    }
+  }
+}
